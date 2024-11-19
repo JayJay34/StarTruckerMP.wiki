@@ -1,5 +1,3 @@
-# Installation
-
 1. Install Star Trucker from [Steam](https://store.steampowered.com/app/2380050/Star\_Trucker/) or the [Xbox app for PC](https://www.xbox.com/en-US/games/store/star-trucker/9MT19Q3CRMQZ).
 2. Find the Star Trucker installation folder.&#x20;
 
